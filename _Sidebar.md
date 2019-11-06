@@ -1,1 +1,1 @@
-* [스터디]()
+* [스터디](https://github.com/EndStudy/Common/wiki/스터디)
