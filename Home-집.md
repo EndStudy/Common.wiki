@@ -1,0 +1,1 @@
+* [스터디 활동 정리](https://github.com/EndStudy/Common/wiki/스터디)
